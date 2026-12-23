@@ -21,7 +21,7 @@ window.PROJECTS = [
     title: 'CRM Sales Opportunities',
     image: 'assets/projects/crm-1.jpg',
     fit: 'contain',
-    summary: 'Analyzed 499 CRM opportunity records from a fictitious company to see where deals are lost in the sales pipeline and how regions compare.',
+    summary: 'Analyzed 8,800 CRM opportunity records from a fictitious company to see where deals are lost in the sales pipeline and how regions compare.',
     tools: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Jupyter Notebook'],
     github: "https://github.com/Valen1022/Data-Projects/blob/main/Project%20Codes/Python/V's_CRM%20Sales%20Opportunities/crm_sales_opportunities.ipynb",
     sections: [
@@ -31,7 +31,7 @@ window.PROJECTS = [
       },
       {
         title: 'Objective',
-        text: 'Analyze historical CRM opportunity data to find patterns, measure sales performance, uncover bottlenecks in the sales funnel and support better sales strategies. The dataset covers March to December 2017 (499 records).'
+        text: 'Analyze historical CRM opportunity data to find patterns, measure sales performance, uncover bottlenecks in the sales funnel and support better sales strategies. The dataset has 8,800 opportunity records, with deals closing between March and December 2017.'
       },
       {
         title: 'What I did',
